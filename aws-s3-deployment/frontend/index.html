@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A secure, continuously deployed static website powered by AWS and GitHub Actions."
+    />
+    <title>Alicade | Cloud Deployment</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="Alicade cloud deployment home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M7 16.5h10.2a4.3 4.3 0 0 0 .5-8.57A6.5 6.5 0 0 0 5.1 9.7 3.5 3.5 0 0 0 7 16.5Z"
+                fill="currentColor"
+                opacity=".95"
+              />
+              <path
+                d="m9.2 12.4 1.8 1.8 3.8-4"
+                stroke="#07111f"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-name">Alicade Cloud</span>
+        </a>
+        <div class="status" aria-label="Deployment status: live">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Deployment live</span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner shell">
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Cloud-native delivery
+          </div>
+          <h1>Fast, secure, always current.</h1>
+          <p class="hero-copy">
+            A modern static experience deployed on AWS and continuously
+            delivered through GitHub Actions.
+          </p>
+          <div class="actions">
+            <a
+              class="button button-primary"
+              href="https://github.com/Alicade123/my-project-continuous-integration----ci"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a
+              class="button button-secondary"
+              href="https://github.com/Alicade123/my-project-continuous-integration----ci/actions"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Deployment history
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content shell" aria-labelledby="stack-heading">
+        <div class="section-heading">
+          <h2 id="stack-heading">Built for reliable delivery</h2>
+          <p>
+            Secure edge delivery, durable object storage, and automated
+            deployments working together.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3 20 6.5v5.2c0 4.4-3.4 7.7-8 9.3-4.6-1.6-8-4.9-8-9.3V6.5L12 3Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="m8.5 12 2.2 2.2 4.8-5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Amazon CloudFront</h3>
+            <p>
+              Low-latency global delivery with HTTPS enforced for every visitor.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M7 17.5h10.2a4.3 4.3 0 0 0 .5-8.57A6.5 6.5 0 0 0 5.1 10.7 3.5 3.5 0 0 0 7 17.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 13v4m-2-2 2 2 2-2"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Amazon S3</h3>
+            <p>
+              Highly durable object storage keeps the website available and
+              resilient.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M6 5.5h12v13H6z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 9h6M9 12h6M9 15h3"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>GitHub Actions</h3>
+            <p>
+              Every approved change is validated and deployed through
+              automation.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner shell">
+        <p>
+          © <span id="year">2026</span>
+          <strong>Alicade</strong>
+        </p>
+        <p>Powered by AWS CloudFront and Amazon S3</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
